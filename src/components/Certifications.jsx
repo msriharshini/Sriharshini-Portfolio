@@ -9,7 +9,7 @@ const Certifications = () => {
       title: 'Career Essentials in Software Development',
       issuer: 'Microsoft & LinkedIn',
       date: 'October 2024',
-      image: '/images/WhatsApp Image 2025-12-14 at 8.14.57 PM.jpeg',
+      image: '/images/WhatsApp Image 2025-12-14 at 8.14.57 PM (1).jpeg',
       icon: (
         <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
@@ -21,7 +21,7 @@ const Certifications = () => {
       title: 'AWS Academy Cloud Foundations',
       issuer: 'Amazon Web Services (AWS)',
       date: 'October 2024',
-      image: '/images/WhatsApp Image 2025-12-14 at 8.14.57 PM (1).jpeg',
+      image: '/images/WhatsApp Image 2025-12-14 at 8.14.57 PM (2).jpeg',
       icon: (
         <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
@@ -32,7 +32,7 @@ const Certifications = () => {
       title: 'Cloud Computing Course Certificate',
       issuer: 'NPTEL',
       date: 'December 2025',
-      image: '/images/WhatsApp Image 2025-12-14 at 8.14.57 PM (2).jpeg',
+      image: '/images/WhatsApp Image 2025-12-14 at 8.22.19 PM.jpeg',
       icon: (
         <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
@@ -44,7 +44,7 @@ const Certifications = () => {
       title: 'SQL Programming',
       issuer: 'LinkedIn Learning',
       date: 'December 2024',
-      image: '/images/WhatsApp Image 2025-12-14 at 8.22.19 PM.jpeg',
+      image: '/images/WhatsApp Image 2025-12-14 at 8.14.57 PM.jpeg',
       icon: (
         <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
