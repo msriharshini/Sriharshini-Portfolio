@@ -1,123 +1,43 @@
 .projects {
-  position: relative;
-  padding: 80px 0 0;
-}
-
-.projects > h2 {
-  text-align: center;
-  font-size: 2.5rem;
-  margin-bottom: 40px;
-}
-
-.projects-scroll-stack {
   max-width: none;
+  margin: 0;
+  padding: 0;
+  position: static;
+  z-index: auto;
 }
 
-.projects-scroll-stack .scroll-stack-card {
-  height: 85vh;
-  width: min(1450px, 92vw);
-  margin: 0 auto;
-  padding: 60px;
+.scroll-stack-scroller.projects-scroll-stack {
+  overflow: visible !important;
+  height: auto !important;
+  overscroll-behavior: auto !important;
+  -webkit-overflow-scrolling: auto !important;
+  scroll-behavior: auto !important;
 }
 
 .projects-scroll-stack .scroll-stack-inner {
-  padding: 15vh 0 50rem;
+  padding: 20vh 5rem 50rem;
 }
 
-/* ==============================
-   STANDARD CARD (2nd & 3rd)
-   ============================== */
-
-.project-scroll-card {
-  display: grid;
-  grid-template-columns: 60% 40%;
-  gap: 48px;
-  height: 100%;
-  align-items: center;
-}
-
-.project-scroll-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 20px;
-}
-
-.project-scroll-type {
-  padding: 6px 16px;
-  background: rgba(139, 92, 246, 0.2);
-  border: 1px solid rgba(139, 92, 246, 0.4);
-  border-radius: 20px;
-  font-size: 0.85rem;
-  color: var(--neon-purple);
-  font-weight: 600;
-}
-
-.project-scroll-links {
-  display: flex;
-  gap: 10px;
-}
-
-.project-scroll-link {
-  width: 35px;
-  height: 35px;
+.projects-scroll-stack .scroll-stack-card {
+  min-height: 92vh;
+  width: min(95vw, 1600px);
+  margin: 0 auto;
+  padding: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(139, 92, 246, 0.1);
-  border: 1px solid rgba(139, 92, 246, 0.3);
-  border-radius: 50%;
-  color: var(--primary-purple);
-  transition: all 0.3s ease;
-}
-
-.project-scroll-link:hover {
-  background: var(--primary-purple);
-  color: white;
-  transform: scale(1.1);
-}
-
-.project-scroll-card h3 {
-  font-size: 1.8rem;
-  margin-bottom: 15px;
-  color: var(--text-white);
-}
-
-.project-scroll-card p {
-  font-size: 1rem;
-  line-height: 1.7;
-  color: var(--text-gray);
-  margin-bottom: 25px;
-}
-
-.project-scroll-tech {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: auto;
-}
-
-.project-scroll-tag {
-  padding: 8px 16px;
-  background: rgba(139, 92, 246, 0.1);
-  border: 1px solid rgba(139, 92, 246, 0.2);
-  border-radius: 20px;
-  font-size: 0.85rem;
-  color: var(--text-gray);
-  font-weight: 500;
+  overflow: visible;
+  box-sizing: border-box;
 }
 
 /* ==============================
-   DOCTAI — PREMIUM CARD
+   DOCTAI — PREMIUM CARD (Card 1)
    ============================== */
 
 .doctai-card-wrapper .scroll-stack-card {
   background: transparent !important;
   border: none !important;
   box-shadow: none !important;
-  padding: 0 !important;
-  height: min(95vh, 1000px) !important;
-  width: min(1600px, 94vw) !important;
 }
 
 .doctai-card {
@@ -128,8 +48,8 @@
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
   border: 1px solid rgba(139, 92, 246, 0.25);
-  border-radius: 32px;
-  padding: 60px;
+  border-radius: 40px;
+  padding: 40px;
   overflow: hidden;
   transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
   box-shadow:
@@ -142,7 +62,7 @@
   content: '';
   position: absolute;
   inset: -2px;
-  border-radius: 34px;
+  border-radius: 42px;
   background: linear-gradient(135deg, rgba(139, 92, 246, 0.3), transparent 40%, transparent 60%, rgba(139, 92, 246, 0.15));
   z-index: -1;
   opacity: 0.6;
@@ -153,7 +73,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  border-radius: 32px;
+  border-radius: 40px;
   background: radial-gradient(ellipse at 30% 50%, rgba(139, 92, 246, 0.06), transparent 70%);
   pointer-events: none;
 }
@@ -185,8 +105,8 @@
 
 .doctai-content {
   display: grid;
-  grid-template-columns: 58% 42%;
-  gap: 48px;
+  grid-template-columns: 45% 55%;
+  gap: 32px;
   height: 100%;
   position: relative;
   z-index: 2;
@@ -199,7 +119,7 @@
   flex-direction: column;
   gap: 0;
   justify-content: center;
-  padding-top: 12px;
+  padding-top: 0;
 }
 
 .doctai-card-header {
@@ -249,7 +169,7 @@
   letter-spacing: -2px;
   line-height: 1.1;
   color: var(--text-white);
-  margin: 10px 0 0;
+  margin: 0;
 }
 
 .doctai-title-gradient {
@@ -264,7 +184,7 @@
   height: 3px;
   background: linear-gradient(90deg, var(--primary-purple), var(--neon-purple));
   border-radius: 2px;
-  margin: 18px 0 16px;
+  margin: 10px 0 10px;
   flex-shrink: 0;
 }
 
@@ -286,7 +206,7 @@
 }
 
 .doctai-highlights {
-  margin-top: 24px;
+  margin-top: 14px;
 }
 
 .doctai-highlights-list {
@@ -316,7 +236,7 @@
 }
 
 .doctai-tech-section {
-  margin-top: 24px;
+  margin-top: 14px;
 }
 
 .doctai-tech-pills {
@@ -370,8 +290,8 @@
 
 .doctai-illustration-bg {
   position: absolute;
-  width: 440px;
-  height: 440px;
+  width: 380px;
+  height: 380px;
   border-radius: 50%;
   background: radial-gradient(circle at center, rgba(139, 92, 246, 0.15) 0%, rgba(139, 92, 246, 0.05) 40%, transparent 70%);
   top: 50%;
@@ -382,8 +302,8 @@
 
 .doctai-glow-platform {
   position: absolute;
-  width: 280px;
-  height: 80px;
+  width: 240px;
+  height: 70px;
   bottom: 5%;
   left: 50%;
   transform: translateX(-50%);
@@ -401,8 +321,8 @@
 
 .doctai-phone-frame {
   position: relative;
-  width: 200px;
-  height: 400px;
+  width: 170px;
+  height: 340px;
   background: linear-gradient(135deg, rgba(30, 30, 40, 0.95), rgba(20, 20, 30, 0.95));
   border: 2px solid rgba(139, 92, 246, 0.3);
   border-radius: 28px;
@@ -572,6 +492,55 @@
 }
 
 /* ==============================
+   PLACEHOLDER CARDS (Cards 2-4)
+   ============================== */
+
+.placeholder-card {
+  overflow: hidden !important;
+  padding: 0 !important;
+  border: none;
+}
+
+.placeholder-card-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+
+.placeholder-card-inner h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  margin: 0;
+}
+
+.placeholder-card-inner h2::after {
+  display: none !important;
+}
+
+.placeholder-card-inner h2::before {
+  display: none !important;
+}
+
+.card-2 {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border-radius: 40px;
+}
+
+.card-3 {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  border-radius: 40px;
+}
+
+.card-4 {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+  border-radius: 40px;
+}
+
+/* ==============================
    RESPONSIVE
    ============================== */
 
@@ -590,17 +559,6 @@
 }
 
 @media (max-width: 1024px) {
-  .projects-scroll-stack .scroll-stack-card {
-    height: auto;
-    min-height: 70vh;
-    padding: 48px 36px;
-  }
-
-  .project-scroll-card {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-
   .doctai-content {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -631,7 +589,7 @@
 
   .doctai-title {
     font-size: 2.8rem;
-    margin-top: 6px;
+    margin-top: 0;
   }
 
   .doctai-highlights-list {
@@ -655,19 +613,6 @@
 }
 
 @media (max-width: 768px) {
-  .projects {
-    padding: 60px 0 0;
-  }
-
-  .projects > h2 {
-    font-size: 2rem;
-  }
-
-  .projects-scroll-stack .scroll-stack-card {
-    padding: 36px 24px;
-    min-height: 60vh;
-  }
-
   .doctai-card {
     padding: 28px 20px;
     border-radius: 24px;
@@ -680,7 +625,7 @@
   }
 
   .doctai-accent-line {
-    margin: 14px 0 12px;
+    margin: 10px 0 10px;
   }
 
   .doctai-right {

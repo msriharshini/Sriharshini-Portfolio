@@ -80,6 +80,8 @@ const ScrollStack = ({
     const stackPositionPx = parsePercentage(stackPosition, containerHeight);
     const scaleEndPositionPx = parsePercentage(scaleEndPosition, containerHeight);
 
+    console.log('ScrollStack: updateCardTransforms fired', { scrollTop, containerHeight, cardsCount: cardsRef.current.length, stackPositionPx });
+
     const endElement = useWindowScroll
       ? document.querySelector('.scroll-stack-end')
       : scrollerRef.current?.querySelector('.scroll-stack-end');
@@ -119,6 +121,7 @@ const ScrollStack = ({
 
       let translateY = 0;
       const isPinned = scrollTop >= pinStart && scrollTop <= pinEnd;
+      if (i === 0) console.log('ScrollStack: card0', { scrollTop, cardTop, pinStart, pinEnd, isPinned, endElementTop });
 
       if (isPinned) {
         translateY = scrollTop - cardTop + stackPositionPx + itemStackDistance * i;
