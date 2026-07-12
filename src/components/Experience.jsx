@@ -4,6 +4,19 @@ import './Experience.css'
 const Experience = () => {
   const experiences = [
     {
+      company: 'AK Info Park',
+      role: 'Data Analysis Intern',
+      period: 'Jun 2025 – Aug 2025',
+      description: 'Built interactive business dashboards and analyzed datasets to support data-driven decision making.',
+      achievements: [
+        'Built interactive business dashboards using Power BI',
+        'Cleaned, transformed, and analyzed datasets using Python and Pandas',
+        'Created visual reports to support data-driven decision making',
+        'Worked with Excel and SQL for data preparation and analysis'
+      ],
+      techStack: ['Power BI', 'Python', 'Pandas', 'NumPy', 'Excel', 'SQL']
+    },
+    {
       company: 'Byte Bash Technologies',
       role: 'Software Developer Intern',
       period: 'Sep 2025 – Present',
@@ -19,7 +32,7 @@ const Experience = () => {
     {
       company: 'J3 Soft Solutions',
       role: 'Software Engineering Intern',
-      period: 'Jan 2026 – Feb 2026',
+      period: 'Jan 2026 – Present',
       description: 'Contributed to the development of DoctAI, an AI-powered healthcare application using React Native and Python Flask, delivering medicine management and health-tech features.',
       achievements: [
         'Built and configured intelligent medicine notification and scheduling modules, enabling cron operations and time-specific medication tracking',

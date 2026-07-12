@@ -6,7 +6,7 @@ const projects = [
   {
     title: 'DoctAI',
     description: 'AI-powered healthcare application featuring medicine management, intelligent medication reminders, dosage tracking and personalized AI recommendations to improve medication adherence.',
-    link: '#',
+    link: 'https://play.google.com/store/apps/details?id=com.doctai.app',
     type: 'AI Healthcare App',
     highlights: [
       'Intelligent medicine reminders',
@@ -29,7 +29,7 @@ const projects = [
   },
   {
     title: 'VITRAK Logistics Platform',
-    description: 'Enterprise logistics platform developed for a Singapore-based client, enabling real-time shipment tracking, transport workflow optimization, and location-based services across responsive web and mobile applications.',
+    description: 'Contributed to the development of the VITRAK Logistics Website, VITRAK User App, and VITRAK Driver App, delivering real-time logistics solutions with live shipment tracking, location-based services, and workflow optimization for customers and delivery partners.',
     link: 'https://vitrak.com.sg',
     type: 'CLIENT PROJECT',
     highlights: [
@@ -75,7 +75,7 @@ const projects = [
   },
   {
     title: 'Emotion AI',
-    description: 'AI-powered conversational platform focused on contextual memory, intelligent interactions, and emotion-aware responses. Built using Retrieval-Augmented Generation (RAG) pipelines and memory-driven AI architecture to deliver personalized, context-aware conversations.',
+    description: 'AI-powered conversational platform built using RAG pipelines and InjectMem-based contextual memory to deliver personalized, emotion-aware interactions with intelligent response generation and long-term conversational context.',
     link: null,
     type: 'AI PLATFORM',
     highlights: [

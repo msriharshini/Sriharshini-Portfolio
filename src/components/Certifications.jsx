@@ -6,6 +6,19 @@ const Certifications = () => {
 
   const certifications = [
     {
+      title: 'Microsoft Certified: Azure Fundamentals (AZ-900)',
+      issuer: 'Microsoft',
+      date: 'July 2026',
+      image: '/images/Az-900.jpeg',
+      icon: (
+        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+          <rect x="4" y="4" width="16" height="16" rx="2" />
+          <path d="M9 8h6M9 12h6M9 16h4" />
+          <path d="M3 10l3-3M21 10l-3-3M3 14l3 3M21 14l-3 3" />
+        </svg>
+      )
+    },
+    {
       title: 'Career Essentials in Software Development',
       issuer: 'Microsoft & LinkedIn',
       date: 'October 2024',
