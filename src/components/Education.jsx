@@ -8,7 +8,7 @@ const Education = () => {
       institution: 'Stella Mary\'s College of Engineering',
       location: 'Kanyakumari, Tamil Nadu',
       period: '2023 - 2027',
-      cgpa: '8.69/10.0',
+      cgpa: '8.87/10.0',
       icon: (
         <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>

@@ -3,12 +3,12 @@ import './Skills.css'
 
 const Skills = () => {
   const skillsData = {
-    'Programming Languages': ['Python', 'C', 'JavaScript'],
-    'Frontend': ['React.js', 'HTML5', 'CSS3', 'Responsive Design'],
-    'Backend': ['Node.js', 'Flask', 'REST APIs'],
-    'Database': ['PostgreSQL', 'Supabase'],
-    'Tools & Technologies': ['Git & GitHub', 'Power BI', 'Excel', 'n8n Workflow'],
-    'Soft Skills': ['Communication', 'Leadership', 'Problem Solving', 'Team Collaboration', 'Event Management']
+    'Programming': ['Python', 'Java', 'C'],
+    'Frontend': ['React.js', 'React Native', 'HTML5', 'CSS3'],
+    'Backend': ['Node.js', 'NestJS', 'Flask', 'REST APIs'],
+    'Databases': ['Supabase', 'PostgreSQL', 'PostGIS', 'MongoDB'],
+    'AI & Automation': ['OpenAI API', 'RAG', 'n8n'],
+    'Tools & Cloud': ['Git', 'GitHub', 'AWS', 'Power BI', 'Excel', 'Google APIs']
   }
 
   return (

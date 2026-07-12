@@ -27,11 +27,11 @@ const Hero = () => {
             <span className="gradient-text">{nameText}</span><span className="name-cursor">|</span>
           </h1>
           <div className="hero-subtitle">
-            <p className="subtitle-text">Computer Science Student</p>
+            <p className="subtitle-text">Software Developer</p>
             <span className="subtitle-divider">•</span>
             <p className="subtitle-text">Full Stack Developer</p>
             <span className="subtitle-divider">•</span>
-            <p className="subtitle-text">Toastmaster</p>
+            <p className="subtitle-text">AI Enthusiast</p>
           </div>
 
           <div className="profile-container-mobile">

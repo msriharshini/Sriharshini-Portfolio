@@ -5,39 +5,28 @@ const Experience = () => {
   const experiences = [
     {
       company: 'Byte Bash Technologies',
-      role: 'Developer',
-      period: 'September 2025 - Present',
-      description: 'Contributing to web development projects including vitrak.com.sg. Participating in technical discussions, assisting in improving workflows, and exploring new tools.',
+      role: 'Software Developer Intern',
+      period: 'Sep 2025 – Present',
+      description: 'Built core features for the Vitrak Logistics Platform, improving logistics workflows and user experience.',
       achievements: [
-        'Enhanced UI/UX for client projects',
-        'Improved development workflows',
-        'Participated in code reviews and technical discussions'
-      ]
+        'Implemented real-time tracking using Supabase Realtime and geospatial functionalities with Google Maps APIs',
+        'Developed features for Emotion AI using RAG pipelines and contextual memory systems',
+        'Contributed to React Native and NestJS applications, enhancing platform functionality, performance, and user experience',
+        'Worked with Supabase Authentication and backend services to support scalable application workflows'
+      ],
+      techStack: ['React Native', 'Node.js', 'NestJS', 'Supabase', 'PostgreSQL', 'MongoDB', 'Google Maps API', 'Stripe', 'Twilio', 'Git', 'GitHub', 'RAG', 'Supabase Realtime']
     },
     {
-      company: 'NXT Platform',
-      role: 'Full Stack Development Intern',
-      period: '2024',
-      description: 'Developed modern web applications using full-stack frameworks and tools. Focused on backend development with Node.js and integrated n8n for workflow automation and API connectivity.',
+      company: 'J3 Soft Solutions',
+      role: 'Software Engineering Intern',
+      period: 'Jan 2026 – Feb 2026',
+      description: 'Contributed to the development of DoctAI, an AI-powered healthcare application using React Native and Python Flask, delivering medicine management and health-tech features.',
       achievements: [
-        'Built responsive web applications with modern frameworks',
-        'Developed backend APIs using Node.js',
-        'Integrated n8n workflow automation system',
-        'Worked on end-to-end full-stack development'
-      ]
-    },
-    {
-      company: 'AK Info Park',
-      role: 'Data Science Intern',
-      period: '2024',
-      location: 'Kanyakumari',
-      description: 'Worked extensively with Power BI to build interactive dashboards. Learned to clean datasets, connect multiple data sources, and convert raw data into meaningful visual insights that drive decision-making.',
-      achievements: [
-        'Built interactive dashboards from scratch',
-        'Cleaned and transformed complex datasets',
-        'Connected and integrated multiple data sources',
-        'Converted raw data into actionable insights'
-      ]
+        'Built and configured intelligent medicine notification and scheduling modules, enabling cron operations and time-specific medication tracking',
+        'Enhanced AI-driven recommendation features through OpenAI API integration to improve personalized healthcare experiences',
+        'Collaborated on backend APIs, database integration, and application testing to deliver reliable healthcare features'
+      ],
+      techStack: ['Python', 'Flask', 'React Native', 'OpenAI API', 'Supabase', 'PostgreSQL', 'Git', 'GitHub']
     }
   ]
 
@@ -62,6 +51,16 @@ const Experience = () => {
                   <li key={i}>{achievement}</li>
                 ))}
               </ul>
+              {exp.techStack && (
+                <div className="tech-stack">
+                  <span className="tech-stack-label">Tech Stack:</span>
+                  <div className="tech-stack-tags">
+                    {exp.techStack.map((tech, i) => (
+                      <span key={i} className="skill-tag">{tech}</span>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         ))}
