@@ -34,13 +34,19 @@
    DOCTAI — PREMIUM CARD (Card 1)
    ============================== */
 
-.doctai-card-wrapper .scroll-stack-card {
+.doctai-card-wrapper .scroll-stack-card,
+.vitrak-card-wrapper .scroll-stack-card,
+.insons-card-wrapper .scroll-stack-card,
+.emotion-card-wrapper .scroll-stack-card {
   background: transparent !important;
   border: none !important;
   box-shadow: none !important;
 }
 
-.doctai-card {
+.doctai-card,
+.vitrak-card,
+.insons-card,
+.emotion-card {
   position: relative;
   height: 100%;
   width: 100%;
@@ -58,7 +64,10 @@
     inset 0 1px 0 rgba(139, 92, 246, 0.1);
 }
 
-.doctai-card::before {
+.doctai-card::before,
+.vitrak-card::before,
+.insons-card::before,
+.emotion-card::before {
   content: '';
   position: absolute;
   inset: -2px;
@@ -69,7 +78,10 @@
   transition: opacity 0.4s ease;
 }
 
-.doctai-card::after {
+.doctai-card::after,
+.vitrak-card::after,
+.insons-card::after,
+.emotion-card::after {
   content: '';
   position: absolute;
   inset: 0;
@@ -78,7 +90,10 @@
   pointer-events: none;
 }
 
-.doctai-card:hover {
+.doctai-card:hover,
+.vitrak-card:hover,
+.insons-card:hover,
+.emotion-card:hover {
   border-color: rgba(139, 92, 246, 0.5);
   box-shadow:
     0 0 40px rgba(139, 92, 246, 0.15),
@@ -87,11 +102,17 @@
   transform: translateY(-4px);
 }
 
-.doctai-card:hover::before {
+.doctai-card:hover::before,
+.vitrak-card:hover::before,
+.insons-card:hover::before,
+.emotion-card:hover::before {
   opacity: 1;
 }
 
-.doctai-spotlight {
+.doctai-spotlight,
+.vitrak-spotlight,
+.insons-spotlight,
+.emotion-spotlight {
   position: absolute;
   width: 400px;
   height: 400px;
@@ -103,7 +124,10 @@
   transition: opacity 0.3s ease;
 }
 
-.doctai-content {
+.doctai-content,
+.vitrak-content,
+.insons-content,
+.emotion-content {
   display: grid;
   grid-template-columns: 45% 55%;
   gap: 32px;
@@ -114,7 +138,10 @@
 
 /* -------- LEFT -------- */
 
-.doctai-left {
+.doctai-left,
+.vitrak-left,
+.insons-left,
+.emotion-left {
   display: flex;
   flex-direction: column;
   gap: 0;
@@ -122,13 +149,19 @@
   padding-top: 0;
 }
 
-.doctai-card-header {
+.doctai-card-header,
+.vitrak-card-header,
+.insons-card-header,
+.emotion-card-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.doctai-badge {
+.doctai-badge,
+.vitrak-badge,
+.insons-badge,
+.emotion-badge {
   display: inline-flex;
   align-items: center;
   padding: 6px 18px;
@@ -142,7 +175,10 @@
   text-transform: uppercase;
 }
 
-.doctai-external-link {
+.doctai-external-link,
+.vitrak-external-link,
+.insons-external-link,
+.emotion-external-link {
   width: 38px;
   height: 38px;
   display: flex;
@@ -156,14 +192,20 @@
   flex-shrink: 0;
 }
 
-.doctai-external-link:hover {
+.doctai-external-link:hover,
+.vitrak-external-link:hover,
+.insons-external-link:hover,
+.emotion-external-link:hover {
   background: var(--primary-purple);
   color: white;
   transform: scale(1.1);
   box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
 }
 
-.doctai-title {
+.doctai-title,
+.vitrak-title,
+.insons-title,
+.emotion-title {
   font-size: 4rem;
   font-weight: 800;
   letter-spacing: -2px;
@@ -172,14 +214,19 @@
   margin: 0;
 }
 
-.doctai-title-gradient {
+.doctai-title-gradient,
+.vitrak-title-gradient,
+.insons-title-gradient,
+.emotion-title-gradient {
   background: linear-gradient(135deg, var(--primary-purple), var(--neon-purple));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.doctai-accent-line {
+.doctai-accent-line,
+.insons-accent-line,
+.emotion-accent-line {
   width: 60px;
   height: 3px;
   background: linear-gradient(90deg, var(--primary-purple), var(--neon-purple));
@@ -188,7 +235,10 @@
   flex-shrink: 0;
 }
 
-.doctai-description {
+.doctai-description,
+.vitrak-description,
+.insons-description,
+.emotion-description {
   font-size: 1rem;
   line-height: 1.7;
   color: var(--text-gray);
@@ -196,7 +246,10 @@
   max-width: 540px;
 }
 
-.doctai-section-title {
+.doctai-section-title,
+.vitrak-section-title,
+.insons-section-title,
+.emotion-section-title {
   font-size: 0.75rem;
   font-weight: 600;
   color: rgba(255, 255, 255, 0.4);
@@ -205,11 +258,16 @@
   margin-bottom: 14px;
 }
 
-.doctai-highlights {
+.doctai-highlights,
+.insons-highlights,
+.emotion-highlights {
   margin-top: 14px;
 }
 
-.doctai-highlights-list {
+.doctai-highlights-list,
+.vitrak-highlights-list,
+.insons-highlights-list,
+.emotion-highlights-list {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -218,7 +276,10 @@
   gap: 10px 32px;
 }
 
-.doctai-highlight-item {
+.doctai-highlight-item,
+.vitrak-highlight-item,
+.insons-highlight-item,
+.emotion-highlight-item {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -228,24 +289,33 @@
   line-height: 1.5;
 }
 
-.doctai-check-icon {
+.doctai-check-icon,
+.vitrak-check-icon,
+.insons-check-icon,
+.emotion-check-icon {
   flex-shrink: 0;
   color: var(--primary-purple);
   width: 14px;
   height: 14px;
 }
 
-.doctai-tech-section {
+.doctai-tech-section,
+.insons-tech-section,
+.emotion-tech-section {
   margin-top: 14px;
 }
 
-.doctai-tech-pills {
+.doctai-tech-pills,
+.insons-tech-pills,
+.emotion-tech-pills {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
-.doctai-tech-pill {
+.doctai-tech-pill,
+.insons-tech-pill,
+.emotion-tech-pill {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -259,19 +329,28 @@
   transition: all 0.25s ease;
 }
 
-.doctai-tech-pill:hover {
+.doctai-tech-pill:hover,
+.vitrak-tech-pill:hover,
+.insons-tech-pill:hover,
+.emotion-tech-pill:hover {
   background: rgba(139, 92, 246, 0.18);
   border-color: rgba(139, 92, 246, 0.35);
   color: var(--neon-purple);
 }
 
-.doctai-tech-pill svg {
+.doctai-tech-pill svg,
+.vitrak-tech-pill svg,
+.insons-tech-pill svg,
+.emotion-tech-pill svg {
   opacity: 0.7;
 }
 
 /* -------- RIGHT -------- */
 
-.doctai-right {
+.doctai-right,
+.vitrak-right,
+.insons-right,
+.emotion-right {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -279,7 +358,9 @@
   height: 100%;
 }
 
-.doctai-illustration {
+.doctai-illustration,
+.insons-illustration,
+.emotion-illustration {
   position: relative;
   display: flex;
   align-items: center;
@@ -288,7 +369,9 @@
   height: 100%;
 }
 
-.doctai-illustration-bg {
+.doctai-illustration-bg,
+.insons-illustration-bg,
+.emotion-illustration-bg {
   position: absolute;
   width: 380px;
   height: 380px;
@@ -300,7 +383,9 @@
   pointer-events: none;
 }
 
-.doctai-glow-platform {
+.doctai-glow-platform,
+.insons-glow-platform,
+.emotion-glow-platform {
   position: absolute;
   width: 240px;
   height: 70px;
@@ -427,7 +512,10 @@
 
 /* -------- FLOATING ICONS -------- */
 
-.doctai-floating-icon {
+.doctai-floating-icon,
+.vitrak-floating-icon,
+.insons-floating-icon,
+.emotion-floating-icon {
   position: absolute;
   z-index: 4;
   display: flex;
@@ -492,52 +580,610 @@
 }
 
 /* ==============================
-   PLACEHOLDER CARDS (Cards 2-4)
+   VITRAK — LOGISTICS CARD (Card 2)
    ============================== */
 
-.placeholder-card {
-  overflow: hidden !important;
-  padding: 0 !important;
-  border: none;
-}
-
-.placeholder-card-inner {
+.vitrak-illustration {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100%;
   width: 100%;
+  height: 100%;
 }
 
-.placeholder-card-inner h2 {
-  font-size: 3rem;
+.vitrak-illustration-bg {
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, rgba(139, 92, 246, 0.15) 0%, rgba(139, 92, 246, 0.05) 40%, transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.vitrak-glow-platform {
+  position: absolute;
+  width: 240px;
+  height: 70px;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at center, rgba(139, 92, 246, 0.25) 0%, rgba(139, 92, 246, 0.08) 50%, transparent 80%);
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(8px);
+}
+
+.vitrak-laptop {
+  position: relative;
+  z-index: 3;
+  filter: drop-shadow(0 10px 40px rgba(139, 92, 246, 0.2));
+  width: 200px;
+}
+
+.vitrak-laptop-screen {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(135deg, rgba(20, 20, 30, 0.95), rgba(10, 10, 18, 0.95));
+  border: 2px solid rgba(139, 92, 246, 0.3);
+  border-radius: 12px 12px 0 0;
+  padding: 8px 8px 6px;
+  box-shadow:
+    0 0 20px rgba(139, 92, 246, 0.15),
+    inset 0 0 30px rgba(139, 92, 246, 0.03);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.vitrak-screen-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.vitrak-screen-logo {
+  font-size: 0.45rem;
   font-weight: 700;
-  color: #fff;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
-  margin: 0;
+  color: rgba(139, 92, 246, 0.8);
+  letter-spacing: 1px;
 }
 
-.placeholder-card-inner h2::after {
-  display: none !important;
+.vitrak-screen-status {
+  font-size: 0.35rem;
+  font-weight: 600;
+  color: #34d399;
+  padding: 1px 5px;
+  background: rgba(52, 211, 153, 0.12);
+  border-radius: 3px;
 }
 
-.placeholder-card-inner h2::before {
-  display: none !important;
+.vitrak-screen-body {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  min-height: 0;
 }
 
-.card-2 {
-  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-  border-radius: 40px;
+.vitrak-screen-map {
+  position: relative;
+  flex: 1;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  overflow: hidden;
+  min-height: 0;
 }
 
-.card-3 {
-  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-  border-radius: 40px;
+.vitrak-route-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
 
-.card-4 {
-  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
-  border-radius: 40px;
+.vitrak-map-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(139, 92, 246, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 92, 246, 0.04) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+.vitrak-screen-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 55px;
+  flex-shrink: 0;
+}
+
+.vitrak-stat-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(139, 92, 246, 0.1);
+  border-radius: 4px;
+  padding: 3px 5px;
+}
+
+.vitrak-stat-label {
+  display: block;
+  font-size: 0.3rem;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.3px;
+}
+
+.vitrak-stat-value {
+  display: block;
+  font-size: 0.55rem;
+  font-weight: 700;
+  color: rgba(139, 92, 246, 0.9);
+}
+
+.vitrak-screen-footer {
+  display: flex;
+  gap: 3px;
+  justify-content: center;
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(139, 92, 246, 0.08);
+}
+
+.vitrak-footer-tab {
+  width: 12px;
+  height: 2px;
+  background: rgba(139, 92, 246, 0.2);
+  border-radius: 1px;
+}
+
+.vitrak-footer-tab.active {
+  background: rgba(139, 92, 246, 0.5);
+  width: 18px;
+}
+
+.vitrak-laptop-base {
+  width: 110%;
+  height: 6px;
+  margin-left: -5%;
+  background: linear-gradient(180deg, rgba(20, 20, 30, 0.95), rgba(10, 10, 18, 0.95));
+  border: 2px solid rgba(139, 92, 246, 0.2);
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.1);
+}
+
+/* VITRAK floating icon positions */
+
+.fi-vitrak-truck {
+  top: 8%;
+  right: -8%;
+  animation-delay: 0s;
+}
+
+.fi-vitrak-package {
+  top: 35%;
+  left: -10%;
+  animation-delay: 0.4s;
+}
+
+.fi-vitrak-pin {
+  top: 60%;
+  right: -6%;
+  animation-delay: 0.8s;
+  width: 42px;
+  height: 42px;
+}
+
+.fi-vitrak-warehouse {
+  top: 3%;
+  left: 3%;
+  animation-delay: 1.2s;
+}
+
+.fi-vitrak-compass {
+  bottom: 25%;
+  left: -8%;
+  animation-delay: 1.6s;
+}
+
+.fi-vitrak-shipment {
+  bottom: 5%;
+  right: 0%;
+  animation-delay: 2s;
+}
+
+/* ==============================
+   INSONS — INDUSTRIAL ENGINEERING CARD (Card 3)
+   ============================== */
+
+.insons-monitor {
+  position: relative;
+  z-index: 3;
+  filter: drop-shadow(0 10px 40px rgba(139, 92, 246, 0.2));
+  width: 200px;
+}
+
+.insons-monitor-screen {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(135deg, rgba(20, 20, 30, 0.95), rgba(10, 10, 18, 0.95));
+  border: 2px solid rgba(139, 92, 246, 0.3);
+  border-radius: 12px 12px 0 0;
+  padding: 8px 8px 6px;
+  box-shadow:
+    0 0 20px rgba(139, 92, 246, 0.15),
+    inset 0 0 30px rgba(139, 92, 246, 0.03);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.insons-screen-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.insons-screen-logo {
+  font-size: 0.45rem;
+  font-weight: 700;
+  color: rgba(139, 92, 246, 0.8);
+  letter-spacing: 1px;
+}
+
+.insons-screen-status {
+  font-size: 0.35rem;
+  font-weight: 600;
+  color: #a78bfa;
+  padding: 1px 5px;
+  background: rgba(167, 139, 250, 0.12);
+  border-radius: 3px;
+}
+
+.insons-screen-body {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  min-height: 0;
+}
+
+.insons-screen-hero {
+  flex: 1;
+  background: rgba(139, 92, 246, 0.08);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+
+.insons-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.insons-hero-title {
+  font-size: 0.45rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+  letter-spacing: 0.5px;
+}
+
+.insons-hero-sub {
+  font-size: 0.35rem;
+  color: rgba(139, 92, 246, 0.8);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.insons-screen-cards {
+  display: flex;
+  gap: 3px;
+  margin-top: 4px;
+}
+
+.insons-service-card {
+  flex: 1;
+  height: 18px;
+  border-radius: 3px;
+}
+
+.sc-card-auto {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.4), rgba(139, 92, 246, 0.2));
+}
+
+.sc-card-transport {
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.35), rgba(167, 139, 250, 0.15));
+}
+
+.sc-card-industrial {
+  background: linear-gradient(135deg, rgba(196, 181, 253, 0.3), rgba(196, 181, 253, 0.1));
+}
+
+.insons-screen-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 55px;
+  flex-shrink: 0;
+}
+
+.insons-stat-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(139, 92, 246, 0.1);
+  border-radius: 4px;
+  padding: 3px 5px;
+}
+
+.insons-stat-label {
+  display: block;
+  font-size: 0.3rem;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.3px;
+}
+
+.insons-stat-value {
+  display: block;
+  font-size: 0.55rem;
+  font-weight: 700;
+  color: rgba(139, 92, 246, 0.9);
+}
+
+.insons-screen-footer {
+  display: flex;
+  gap: 3px;
+  justify-content: center;
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(139, 92, 246, 0.08);
+}
+
+.insons-footer-tab {
+  width: 12px;
+  height: 2px;
+  background: rgba(139, 92, 246, 0.2);
+  border-radius: 1px;
+}
+
+.insons-footer-tab.active {
+  background: rgba(139, 92, 246, 0.5);
+  width: 18px;
+}
+
+.insons-monitor-stand {
+  width: 60%;
+  height: 8px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, rgba(20, 20, 30, 0.95), rgba(10, 10, 18, 0.95));
+  border: 2px solid rgba(139, 92, 246, 0.2);
+  border-top: none;
+  border-radius: 0 0 4px 4px;
+}
+
+.insons-monitor-base {
+  width: 80%;
+  height: 4px;
+  margin: 0 auto;
+  background: rgba(10, 10, 18, 0.95);
+  border: 2px solid rgba(139, 92, 246, 0.15);
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.1);
+}
+
+/* INSONS floating icon positions */
+
+.fi-insons-gear {
+  top: 8%;
+  right: -8%;
+  animation-delay: 0s;
+}
+
+.fi-insons-factory {
+  top: 35%;
+  left: -10%;
+  animation-delay: 0.4s;
+}
+
+.fi-insons-robot {
+  top: 60%;
+  right: -6%;
+  animation-delay: 0.8s;
+  width: 42px;
+  height: 42px;
+}
+
+.fi-insons-blueprint {
+  top: 3%;
+  left: 3%;
+  animation-delay: 1.2s;
+}
+
+.fi-insons-chart {
+  bottom: 25%;
+  left: -8%;
+  animation-delay: 1.6s;
+}
+
+.fi-insons-globe {
+  bottom: 5%;
+  right: 0%;
+  animation-delay: 2s;
+}
+
+/* ==============================
+   EMOTION AI — NEURAL CORE ILLUSTRATION (Card 4)
+   ============================== */
+
+.emotion-neural-core {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  height: 200px;
+}
+
+.emotion-neural-glow {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, rgba(139, 92, 246, 0.2) 0%, rgba(139, 92, 246, 0.08) 30%, transparent 60%);
+  animation: emotion-pulse 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes emotion-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.15); opacity: 1; }
+}
+
+.emotion-brain-container {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(10, 10, 18, 0.8);
+  border: 1.5px solid rgba(139, 92, 246, 0.3);
+  box-shadow:
+    0 0 20px rgba(139, 92, 246, 0.15),
+    inset 0 0 20px rgba(139, 92, 246, 0.05);
+}
+
+.emotion-brain-svg {
+  display: block;
+}
+
+.emotion-neural-nodes {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.emotion-chat-interface {
+  position: absolute;
+  bottom: -10px;
+  right: -20px;
+  width: 90px;
+  background: rgba(15, 15, 20, 0.85);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  border-radius: 10px;
+  padding: 6px 8px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(139, 92, 246, 0.1);
+}
+
+.emotion-chat-msg {
+  font-size: 0.35rem;
+  padding: 3px 6px;
+  border-radius: 6px;
+  margin-bottom: 3px;
+  max-width: 85%;
+  line-height: 1.3;
+}
+
+.emotion-chat-msg.received {
+  background: rgba(139, 92, 246, 0.12);
+  color: rgba(255, 255, 255, 0.7);
+  align-self: flex-start;
+}
+
+.emotion-chat-msg.sent {
+  background: rgba(139, 92, 246, 0.2);
+  color: rgba(255, 255, 255, 0.8);
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.emotion-chat-msg.typing {
+  display: flex;
+  gap: 2px;
+  background: rgba(139, 92, 246, 0.08);
+  align-items: center;
+  padding: 4px 8px;
+}
+
+.emotion-type-dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(139, 92, 246, 0.5);
+  animation: emotion-type 1.2s ease-in-out infinite;
+}
+
+.emotion-type-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.emotion-type-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes emotion-type {
+  0%, 60%, 100% { opacity: 0.3; transform: translateY(0); }
+  30% { opacity: 1; transform: translateY(-3px); }
+}
+
+/* EMOTION AI floating icon positions */
+
+.fi-emotion-brain {
+  top: 2%;
+  right: -2%;
+  animation-delay: 0s;
+  width: 42px;
+  height: 42px;
+}
+
+.fi-emotion-chat {
+  top: 30%;
+  left: -8%;
+  animation-delay: 0.4s;
+}
+
+.fi-emotion-sparkle {
+  top: 58%;
+  right: -6%;
+  animation-delay: 0.8s;
+}
+
+.fi-emotion-memory {
+  top: 8%;
+  left: 2%;
+  animation-delay: 1.2s;
+}
+
+.fi-emotion-hologram {
+  bottom: 22%;
+  left: -6%;
+  animation-delay: 1.6s;
+  width: 42px;
+  height: 42px;
+}
+
+.fi-emotion-network {
+  bottom: 6%;
+  right: 2%;
+  animation-delay: 2s;
 }
 
 /* ==============================
@@ -545,34 +1191,55 @@
    ============================== */
 
 @media (max-width: 1200px) {
-  .doctai-content {
+  .doctai-content,
+  .vitrak-content,
+  .insons-content,
+  .emotion-content {
     gap: 36px;
   }
 
-  .doctai-title {
+  .doctai-title,
+  .vitrak-title,
+  .insons-title,
+  .emotion-title {
     font-size: 3.2rem;
   }
 
-  .doctai-highlights-list {
+  .doctai-highlights-list,
+  .vitrak-highlights-list,
+  .insons-highlights-list,
+  .emotion-highlights-list {
     gap: 8px 24px;
   }
 }
 
 @media (max-width: 1024px) {
-  .doctai-content {
+  .doctai-content,
+  .vitrak-content,
+  .insons-content,
+  .emotion-content {
     grid-template-columns: 1fr;
     gap: 28px;
   }
 
-  .doctai-card {
+  .doctai-card,
+  .vitrak-card,
+  .insons-card,
+  .emotion-card {
     padding: 40px 36px;
   }
 
-  .doctai-right {
+  .doctai-right,
+  .vitrak-right,
+  .insons-right,
+  .emotion-right {
     height: 320px;
   }
 
-  .doctai-illustration-bg {
+  .doctai-illustration-bg,
+  .vitrak-illustration-bg,
+  .insons-illustration-bg,
+  .emotion-illustration-bg {
     width: 300px;
     height: 300px;
   }
@@ -582,25 +1249,40 @@
     height: 320px;
   }
 
-  .doctai-glow-platform {
+  .doctai-glow-platform,
+  .vitrak-glow-platform,
+  .insons-glow-platform,
+  .emotion-glow-platform {
     width: 200px;
     height: 60px;
   }
 
-  .doctai-title {
+  .doctai-title,
+  .vitrak-title,
+  .insons-title,
+  .emotion-title {
     font-size: 2.8rem;
     margin-top: 0;
   }
 
-  .doctai-highlights-list {
+  .doctai-highlights-list,
+  .vitrak-highlights-list,
+  .insons-highlights-list,
+  .emotion-highlights-list {
     grid-template-columns: 1fr;
   }
 
-  .doctai-highlights {
+.doctai-highlights,
+.vitrak-highlights,
+.insons-highlights,
+.emotion-highlights {
     margin-top: 18px;
   }
 
-  .doctai-tech-section {
+.doctai-tech-section,
+.vitrak-tech-section,
+.insons-tech-section,
+.emotion-tech-section {
     margin-top: 18px;
   }
 
@@ -610,25 +1292,78 @@
   .fi-brain { top: 2%; left: 15%; }
   .fi-bottle { bottom: 18%; left: 0; }
   .fi-bell { bottom: 5%; right: 8%; }
+
+  .fi-vitrak-truck { top: 5%; right: 2%; }
+  .fi-vitrak-package { top: 25%; left: 2%; }
+  .fi-vitrak-pin { top: 50%; right: 0; }
+  .fi-vitrak-warehouse { top: 2%; left: 15%; }
+  .fi-vitrak-compass { bottom: 18%; left: 0; }
+  .fi-vitrak-shipment { bottom: 5%; right: 8%; }
+
+  .fi-insons-gear { top: 5%; right: 2%; }
+  .fi-insons-factory { top: 25%; left: 2%; }
+  .fi-insons-robot { top: 50%; right: 0; }
+  .fi-insons-blueprint { top: 2%; left: 15%; }
+  .fi-insons-chart { bottom: 18%; left: 0; }
+  .fi-insons-globe { bottom: 5%; right: 8%; }
+
+  .fi-emotion-brain { top: 5%; right: 2%; }
+  .fi-emotion-chat { top: 25%; left: 2%; }
+  .fi-emotion-sparkle { top: 50%; right: 0; }
+  .fi-emotion-memory { top: 2%; left: 15%; }
+  .fi-emotion-hologram { bottom: 18%; left: 0; }
+  .fi-emotion-network { bottom: 5%; right: 8%; }
+
+  .vitrak-laptop {
+    width: 160px;
+  }
+
+  .vitrak-screen-sidebar {
+    width: 50px;
+  }
+
+  .insons-monitor {
+    width: 160px;
+  }
+
+  .insons-screen-sidebar {
+    width: 50px;
+  }
+
+  .emotion-neural-core {
+    transform: scale(0.85);
+  }
 }
 
 @media (max-width: 768px) {
-  .doctai-card {
+  .doctai-card,
+  .vitrak-card,
+  .insons-card,
+  .emotion-card {
     padding: 28px 20px;
     border-radius: 24px;
   }
 
-  .doctai-title {
+  .doctai-title,
+  .vitrak-title,
+  .insons-title,
+  .emotion-title {
     font-size: 2.2rem;
     letter-spacing: -1px;
     margin-top: 4px;
   }
 
-  .doctai-accent-line {
+.doctai-accent-line,
+.vitrak-accent-line,
+.insons-accent-line,
+.emotion-accent-line {
     margin: 10px 0 10px;
   }
 
-  .doctai-right {
+  .doctai-right,
+  .vitrak-right,
+  .insons-right,
+  .emotion-right {
     height: 260px;
   }
 
@@ -637,21 +1372,53 @@
     height: 260px;
   }
 
-  .doctai-illustration-bg {
+  .doctai-illustration-bg,
+  .vitrak-illustration-bg,
+  .insons-illustration-bg,
+  .emotion-illustration-bg {
     width: 240px;
     height: 240px;
   }
 
-  .doctai-tech-pills {
+.doctai-tech-pills,
+.vitrak-tech-pills,
+.insons-tech-pills,
+.emotion-tech-pills {
     gap: 6px;
   }
 
-  .doctai-tech-pill {
+.doctai-tech-pill,
+.vitrak-tech-pill,
+.insons-tech-pill,
+.emotion-tech-pill {
     padding: 4px 10px;
     font-size: 0.75rem;
   }
 
-  .doctai-highlight-item {
+  .doctai-highlight-item,
+  .vitrak-highlight-item,
+  .insons-highlight-item,
+  .emotion-highlight-item {
     font-size: 0.82rem;
+  }
+
+  .vitrak-laptop {
+    width: 130px;
+  }
+
+  .vitrak-screen-sidebar {
+    width: 45px;
+  }
+
+  .insons-monitor {
+    width: 130px;
+  }
+
+  .insons-screen-sidebar {
+    width: 45px;
+  }
+
+  .emotion-neural-core {
+    transform: scale(0.7);
   }
 }
