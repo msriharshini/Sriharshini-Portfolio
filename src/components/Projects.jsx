@@ -322,6 +322,7 @@ const Projects = () => {
 
   return (
     <section id="projects" className="projects">
+      <h2 className="gradient-text">Featured Projects</h2>
       <ScrollStack
         useWindowScroll
         itemDistance={200}
